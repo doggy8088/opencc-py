@@ -128,7 +128,7 @@ class ConverterTests(unittest.TestCase):
             ("网络栈和网络适配器", "網路堆疊和網路介面卡"),
             ("Web 平台库", "Web 平台函式庫"),
             ("for 循环和while 循环", "for 迴圈和while 迴圈"),
-            ("元数据 API", "Metadata API"),
+            ("元数据 API", "中繼資料 API"),
             ("类（ Class ）加载器", "類別（ Class ）載入器"),
             ("“数据库”, “网络请求”", "“資料庫”, “網路請求”"),
             ("项目设置：默认值", "專案設定：預設值"),
