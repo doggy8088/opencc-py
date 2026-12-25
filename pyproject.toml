@@ -53,6 +53,7 @@ include = [
   "/tools",
   "/README.md",
   "/LICENSE",
+  "/LICENSE-UNICODE.txt",
   "/CHANGELOG.md",
   "/pyproject.toml"
 ]
