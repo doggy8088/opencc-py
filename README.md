@@ -148,6 +148,8 @@ PyPI 發布流程請見 [PUBLISHING.md](PUBLISHING.md)。
 
 MIT
 
+轉換字典源自 [OpenCC](https://github.com/BYVoid/OpenCC)（Apache-2.0）並經過修改，授權見 [LICENSE-OPENCC.txt](https://github.com/doggy8088/opencc-py/blob/main/LICENSE-OPENCC.txt)。
+
 罕用字對照表取自 Unicode 的 Unihan 資料，授權見 [LICENSE-UNICODE.txt](https://github.com/doggy8088/opencc-py/blob/main/LICENSE-UNICODE.txt)。
 
 ## 台灣詞彙品質改善

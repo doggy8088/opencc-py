@@ -54,6 +54,7 @@ include = [
   "/README.md",
   "/LICENSE",
   "/LICENSE-UNICODE.txt",
+  "/LICENSE-OPENCC.txt",
   "/CHANGELOG.md",
   "/pyproject.toml"
 ]
