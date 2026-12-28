@@ -59020,7 +59020,6 @@ while 循環	while 迴圈
 屏蔽	遮罩
 嵌套	巢狀 (Nesting)
 工具鏈	工具鏈
-巨石	單體
 布爾值	布林值
 布爾型	布林型別
 帶寬	頻寬
@@ -59106,7 +59105,6 @@ while 循環	while 迴圈
 模組的庫	模組的函式庫
 樣例	範例
 權限	權限
-法學碩士	LLM
 派生物件	衍生物件
 流程	流程
 流程圖	流程圖
@@ -59431,7 +59429,6 @@ callback	回調
 遮罩	屏蔽
 巢狀 (Nesting)	嵌套
 工具鏈	工具鏈
-單體	巨石
 布林值	布爾值
 布林型別	布爾型
 頻寬	帶寬
@@ -59515,7 +59512,6 @@ callback	回調
 模組的函式庫	模組的庫
 範例	樣例
 權限	權限
-LLM	法學碩士
 衍生物件	派生物件
 流程	流程
 流程圖	流程圖
@@ -60936,8 +60932,8 @@ DICT_METADATA = {
     'TS_PHRASES': {'entries': 1, 'sha256': '26c1773b82d2a8bcf679897c61d8eca4855f7e900ab07369b3c72264d626be51'},
     'TW_2_TAI': {'entries': 1, 'sha256': 'dcd7c60d518842138b97b60e9ff3c7003b116f100e633f3e23710384e2adb942'},
     'TW_2_TAI_REV': {'entries': 1, 'sha256': 'c9b2768437bd2b63999bad3fb704052d50e955ef19e846c0d25d93fe6ad60976'},
-    'TW_PHRASES_CUSTOM': {'entries': 1, 'sha256': '4c83438899e7b7f780f86d5bac284c5138eeb0465d039a8051c511699d602dd8'},
-    'TW_PHRASES_CUSTOM_REV': {'entries': 1, 'sha256': '14c93f592258881cfe204861773e81a60bd904dca0a2ad57c74cfcafe0207003'},
+    'TW_PHRASES_CUSTOM': {'entries': 1, 'sha256': 'dd63816771c42c8d59f4588658d6d70cc227433fffdc7ac4d2f19eb64f47bc38'},
+    'TW_PHRASES_CUSTOM_REV': {'entries': 1, 'sha256': '7e70d45005185fdc49f1731dc06ffc028c614783b1033d55678bcb8f5bd41351'},
     'TW_PHRASES_IT': {'entries': 1, 'sha256': '5e53f85e533f8ac8149811aae472d0ab1f41aa0e68e9e34e3de6f43d4ab34cb0'},
     'TW_PHRASES_NAME': {'entries': 1, 'sha256': 'e9f014bdcc96ef2e1e5816c506f16e470f9c9a20121820a706855b973523d86e'},
     'TW_PHRASES_OTHER': {'entries': 1, 'sha256': 'fc7ca85aa5e056379e1164c5665d0eb9df48bfb95871d27555ae001ce4ec8c53'},
