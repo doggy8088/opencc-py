@@ -15,10 +15,10 @@ class TaiwanQualityTests(unittest.TestCase):
             with self.subTest(route=route, source=source):
                 self.assertEqual(convert(source), expected)
                 self.assertEqual(convert(expected), expected)
-                if route in ('tw2', 'twp'):
+                if route in ('tw2', 'twp', 'tw2g'):
                     self.assertNotIn('賬', expected)
                     self.assertNotIn('羣', expected)
-        self.assertEqual(set(routes), {'t', 'tw', 'hk', 'tw2', 'twp'})
+        self.assertEqual(set(routes), {'t', 'tw', 'hk', 'tw2', 'twp', 'tw2g'})
 
     def test_other_sources_leave_no_simplified_characters(self):
         for source_locale, target_locale, text, expected in (

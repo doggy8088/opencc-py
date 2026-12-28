@@ -56,6 +56,11 @@ def from_tw2() -> DictGroup:
     )
 
 
+def from_tw2g() -> DictGroup:
+    """The same words as tw2: both write 軟體 and 程式碼."""
+    return from_tw2()
+
+
 def from_twp() -> DictGroup:
     return DictGroup.from_strings(
         dict_data.TW_VARIANTS_REV,
@@ -94,6 +99,18 @@ def to_tw2() -> DictGroup:
     )
 
 
+def to_tw2g() -> DictGroup:
+    """tw2 for general documents: later entries override the tw2 ones."""
+    return DictGroup.from_strings(
+        dict_data.TW_VARIANTS,
+        dict_data.TW_PHRASES_CUSTOM,
+        TW_PHRASES_CUSTOM_ADDITIONS,
+        dict_data.TW_2_TAI,
+        taiwan_quality.TW2,
+        taiwan_quality.TW2G,
+    )
+
+
 def to_twp() -> DictGroup:
     return DictGroup.from_strings(
         dict_data.TW_VARIANTS,
@@ -114,6 +131,7 @@ def from_map() -> dict[str, DictGroup]:
         "hk": from_hk(),
         "tw": from_tw(),
         "tw2": from_tw2(),
+        "tw2g": from_tw2g(),
         "twp": from_twp(),
         "jp": from_jp(),
     }
@@ -125,6 +143,7 @@ def to_map() -> dict[str, DictGroup]:
         "hk": to_hk(),
         "tw": to_tw(),
         "tw2": to_tw2(),
+        "tw2g": to_tw2g(),
         "twp": to_twp(),
         "jp": to_jp(),
     }
@@ -141,6 +160,7 @@ def cn2t_preset() -> LocalePreset:
             "hk": to_hk(),
             "tw": to_tw(),
             "tw2": to_tw2(),
+            "tw2g": to_tw2g(),
             "twp": to_twp(),
             "jp": to_jp(),
         },
@@ -153,6 +173,7 @@ def t2cn_preset() -> LocalePreset:
             "hk": from_hk(),
             "tw": from_tw(),
             "tw2": from_tw2(),
+            "tw2g": from_tw2g(),
             "twp": from_twp(),
             "jp": from_jp(),
         },

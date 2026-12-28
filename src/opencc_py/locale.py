@@ -8,6 +8,7 @@ from .locale_data import (
     from_map,
     from_tw,
     from_tw2,
+    from_tw2g,
     from_twp,
     to_cn,
     to_hk,
@@ -15,6 +16,7 @@ from .locale_data import (
     to_map,
     to_tw,
     to_tw2,
+    to_tw2g,
     to_twp,
 )
 
@@ -24,6 +26,7 @@ class From:
     hk = staticmethod(from_hk)
     tw = staticmethod(from_tw)
     tw2 = staticmethod(from_tw2)
+    tw2g = staticmethod(from_tw2g)
     twp = staticmethod(from_twp)
     jp = staticmethod(from_jp)
 
@@ -33,6 +36,7 @@ class To:
     hk = staticmethod(to_hk)
     tw = staticmethod(to_tw)
     tw2 = staticmethod(to_tw2)
+    tw2g = staticmethod(to_tw2g)
     twp = staticmethod(to_twp)
     jp = staticmethod(to_jp)
 

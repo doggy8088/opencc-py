@@ -6,8 +6,8 @@ from opencc_py.core import OpenCCError
 
 class PresetsAndLocaleTests(unittest.TestCase):
     def test_locale_maps_contain_expected_keys(self):
-        self.assertEqual(set(locale.from_map()), {"cn", "hk", "tw", "tw2", "twp", "jp"})
-        self.assertEqual(set(locale.to_map()), {"cn", "hk", "tw", "tw2", "twp", "jp"})
+        self.assertEqual(set(locale.from_map()), {"cn", "hk", "tw", "tw2", "tw2g", "twp", "jp"})
+        self.assertEqual(set(locale.to_map()), {"cn", "hk", "tw", "tw2", "tw2g", "twp", "jp"})
         self.assertGreater(len(locale.From.cn()), 0)
         self.assertGreater(len(locale.To.cn()), 0)
 

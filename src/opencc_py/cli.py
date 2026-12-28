@@ -13,8 +13,8 @@ def main(argv: list[str] | None = None) -> int:
         description="Convert Chinese text between OpenCC locales.",
     )
     parser.add_argument("file", help="Input UTF-8 text file")
-    parser.add_argument("from_locale", help="Source locale: cn, hk, tw, tw2, twp, jp, or t")
-    parser.add_argument("to_locale", help="Target locale: cn, hk, tw, tw2, twp, jp, or t")
+    parser.add_argument("from_locale", help="Source locale: cn, hk, tw, tw2, tw2g, twp, jp, or t")
+    parser.add_argument("to_locale", help="Target locale: cn, hk, tw, tw2, tw2g, twp, jp, or t")
     output_group = parser.add_mutually_exclusive_group()
     output_group.add_argument("-o", "--output", help="Output file path")
     output_group.add_argument("-i", "--in-place", action="store_true", help="Overwrite the input file")
