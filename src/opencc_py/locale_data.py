@@ -66,6 +66,7 @@ def from_twp() -> DictGroup:
         dict_data.TW_VARIANTS_REV,
         dict_data.TW_VARIANTS_REV_PHRASES,
         dict_data.TW_PHRASES_REV,
+        taiwan_quality.TWP_REV,
     )
 
 
@@ -78,7 +79,7 @@ def from_jp() -> DictGroup:
 
 
 def to_cn() -> DictGroup:
-    return DictGroup.from_strings(dict_data.TS_CHARACTERS, dict_data.TS_PHRASES)
+    return DictGroup.from_strings(dict_data.TS_CHARACTERS, dict_data.TS_PHRASES, taiwan_quality.TO_CN)
 
 
 def to_hk() -> DictGroup:
@@ -86,7 +87,7 @@ def to_hk() -> DictGroup:
 
 
 def to_tw() -> DictGroup:
-    return DictGroup.from_strings(dict_data.TW_VARIANTS)
+    return DictGroup.from_strings(dict_data.TW_VARIANTS, taiwan_quality.TW)
 
 
 def to_tw2() -> DictGroup:
